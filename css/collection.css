@@ -13,9 +13,9 @@ body {
 
 .container {
     display: flex;
-    max-width: 1200px;
+    max-width: 1366px;
     margin: 0 auto;
-    padding: 50px 20px;
+    padding: 10px 0px;
     gap: 50px;
 }
 

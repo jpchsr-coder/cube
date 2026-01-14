@@ -60,7 +60,7 @@ img {
   align-items: center;
   justify-content: center;
   gap: .6rem;
-  padding: .9rem 1.4rem;
+  padding: .1rem 1.4rem;
   border-radius: 28px;
   text-decoration: none;
   font-weight: 600;
@@ -101,7 +101,7 @@ img {
   right: 0;
   z-index: 100;
   background: transparent;
-  padding: 16px 0;
+  
   transition: background-color 0.3s ease
 }
 
@@ -228,12 +228,12 @@ img {
 
 .hero-copy .pill {
   display: inline-block;
-  background: #dfe6e2;
-  color: #0b3b26;
+  background: #016630;
+  color: #ffffff;
   padding: .35rem .8rem;
   border-radius: 999px;
   font-size: .85rem;
-  font-weight: 600
+ 
 }
 
 .hero h1 {
