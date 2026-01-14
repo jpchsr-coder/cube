@@ -84,6 +84,35 @@ if (form && addToCart){
   updateCartLink();
 }
 
+// Collection Accordion
+const accordionHeaders = document.querySelectorAll('.accordion-header');
+if (accordionHeaders.length > 0) {
+  accordionHeaders.forEach(header => {
+    header.addEventListener('click', () => {
+      const item = header.parentElement;
+      const isActive = item.classList.contains('active');
+      
+      // Close all items
+      document.querySelectorAll('.accordion-item').forEach(i => {
+        i.classList.remove('active');
+        const icon = i.querySelector('i');
+        if (icon) {
+          icon.className = 'fas fa-plus';
+        }
+      });
+      
+      // Open clicked item if it was closed
+      if (!isActive) {
+        item.classList.add('active');
+        const icon = header.querySelector('i');
+        if (icon) {
+          icon.className = 'fas fa-minus';
+        }
+      }
+    });
+  });
+}
+
 // Counters on scroll
 const counters = document.querySelectorAll('.counter span[data-count]');
 if (counters.length){

@@ -10,6 +10,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./css/styles.css" />
   <link rel="stylesheet" href="./css/product.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <link rel="stylesheet" href="./css/collection.css" />
 </head>
 <body>
   <header class="site-header">
@@ -230,117 +232,79 @@
           </div>
       </div>
 
-      <div class="product-right">
-        <h2>GTG Perfumes</h2>
-        <p class="meta">★ ★ ★ ★ ★ 4.7 (999+ reviews)</p>
-        <p class="lead">Experience the timeless allure backed by modern artistry, captured in every bottle of our fragrance. Crafted for those who seek to elevate their essence with purpose and sophistication.</p>
+     
+    </section>
 
-        <div class="badge">Most Popular</div>
-
-        <form id="purchaseForm" class="purchase-form">
-          <fieldset class="sub-type">
-            <legend class="sr-only">Subscription Type</legend>
-            <label class="radio">
-              <input type="radio" name="subsize" value="single" checked />
-              <span>Single Subscription</span>
-              <span class="price">$99.99 <s>$146</s></span>
-            </label>
-            <div class="expand" data-panel="single">
-              <div class="group">
-                <div class="group-title">Choose a Fragrance</div>
-                <label class="radio card"><input type="radio" name="fragrance" value="original" checked /><span>Original</span></label>
-                <label class="radio card"><input type="radio" name="fragrance" value="lily" /><span>Lily</span></label>
-                <label class="radio card"><input type="radio" name="fragrance" value="rose" /><span>Rose</span></label>
+    <!-- Collection Section -->
+    <section class="collection-section">
+      <div class="container">
+        <div class="content">
+          <h2>Our Collection</h2>
+          
+          <div class="accordion">
+            <div class="accordion-item active">
+              <div class="accordion-header">
+                <span>Signature Scents</span>
+                <i class="fas fa-minus"></i>
               </div>
-              <div class="group">
-                <div class="group-title">What's Included</div>
-                <label class="radio pill"><input type="radio" name="purchase" value="every30" checked /><span>Every 30 Days</span></label>
-                <label class="radio pill"><input type="radio" name="purchase" value="one-time" /><span>One Time (Free)</span></label>
-                <label class="radio pill"><input type="radio" name="purchase" value="every60" /><span>Every 60 Days</span></label>
+              <div class="accordion-content">
+                <p>Discover our curated line of signature perfumes, designed to become your daily companion.</p>
               </div>
-              <ul class="list">
-                <li>1 Bottle Shipped Monthly</li>
-                <li>50% OFF Shipping</li>
-                <li>Pause or Cancel Anytime After 3 Months Minimum</li>
-                <li>28 Day Money Back Guarantee</li>
-              </ul>
             </div>
-
-            <label class="radio">
-              <input type="radio" name="subsize" value="double" />
-              <span>Double Subscription</span>
-              <span class="price">$169.99 <s>$246</s></span>
-            </label>
-            <div class="expand" data-panel="double">
-              <p>Get 2 bottles every delivery. Great for gifting or mixing scents.</p>
+            
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span>Signature Scents</span>
+                <i class="fas fa-plus"></i>
+              </div>
             </div>
-          </fieldset>
-
-          <a id="addToCart" class="btn btn-dark block" href="#">Add to Cart</a>
-        </form>
+            
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span>Signature Scents</span>
+                <i class="fas fa-plus"></i>
+              </div>
+            </div>
+            
+            <div class="accordion-item">
+              <div class="accordion-header">
+                <span>Signature Scents</span>
+                <i class="fas fa-plus"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="image-section">
+          <img src="assets/img/60a31355ad8d95a8a0b6a7d8d5cbfff286a9dbe8.jpg" alt="Signature Perfume">
+        </div>
       </div>
     </section>
 
-    <!-- Collection + Counters -->
-    <section class="section collection">
-      <div class="container grid-2">
-        <div>
-          <h3>Our Collection</h3>
-          <details open class="accordion">
-            <summary>Signature Scents</summary>
-            <p>Discover our curated line of signature perfumes, designed to become your daily companion.</p>
-          </details>
-          <details class="accordion"><summary>Signature Scents</summary></details>
-          <details class="accordion"><summary>Signature Scents</summary></details>
-          <details class="accordion"><summary>Signature Scents</summary></details>
+    <!-- Counters Section -->
+    <section class="counters-section">
+      <div class="container">
+        <div class="counter-item">
+          <span class="counter" data-count="84">84%</span>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
         </div>
-        <div>
-          <img class="rounded" src="./assets/img/60a31355ad8d95a8a0b6a7d8d5cbfff286a9dbe8.jpg" alt="hands with perfume" loading="lazy" />
+        <div class="counter-item">
+          <span class="counter" data-count="78">78%</span>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
         </div>
-      </div>
-
-      <div class="band">
-        <div class="container counters">
-          <div class="counter"><span data-count="84">0</span>%<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p></div>
-          <div class="counter"><span data-count="78">0</span>%<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p></div>
-          <div class="counter"><span data-count="89">0</span>%<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p></div>
-          <div class="counter"><span data-count="90">0</span>%<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p></div>
+        <div class="counter-item">
+          <span class="counter" data-count="89">89%</span>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
+        </div>
+        <div class="counter-item">
+          <span class="counter" data-count="90">90%</span>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit</p>
         </div>
       </div>
     </section>
 
     <!-- Comparison Table -->
-    <section class="section container">
-      <h3 class="center">Why GTG is the #1 Choice</h3>
-      <div class="brand-cards">
-        <figure class="brand active"><img src="./assets/img/a8c8f067b9a3a2d097a82012c1bf9fd831a81dcb.jpg" alt="GTG" loading="lazy" /></figure>
-        <figure class="brand"><img src="./assets/img/f7d2a29c6a0c7e783b9b54e2b2dd33f72b786b44.jpg" alt="Arose" loading="lazy" /></figure>
-        <figure class="brand"><img src="./assets/img/aed0e9a718e6863cb177edc099de63dbd908eb05.jpg" alt="Bella" loading="lazy" /></figure>
-        <figure class="brand"><img src="./assets/img/12fac48c6538ab6d7d8141a165d9e6b51676f545.png" alt="Daisies" loading="lazy" /></figure>
-      </div>
-      <table class="compare">
-        <thead>
-          <tr>
-            <th>Qualities</th>
-            <th>GTG</th>
-            <th>Arose</th>
-            <th>Bella</th>
-            <th>Daisies</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td>Potency Concentration</td><td>10x</td><td>1x</td><td>1x</td><td>10x</td></tr>
-          <tr><td>Longevity</td><td>✔</td><td>✖</td><td>✔</td><td>✖</td></tr>
-          <tr><td>Sillage</td><td>✔</td><td>✖</td><td>✖</td><td>✔</td></tr>
-          <tr><td>Bottle Design Score</td><td>9</td><td>5</td><td>6</td><td>2</td></tr>
-          <tr><td>Blend and Harmony</td><td>✔</td><td>✖</td><td>✔</td><td>✔</td></tr>
-          <tr><td>Skin Compatibility</td><td>✔</td><td>✖</td><td>✔</td><td>✔</td></tr>
-          <tr><td>Scent Profile</td><td>✔</td><td>✔</td><td>✖</td><td>✔</td></tr>
-          <tr><td>Price vs. Quality</td><td>✔</td><td>✖</td><td>✔</td><td>✔</td></tr>
-        </tbody>
-      </table>
-      <p class="center"><a class="btn btn-dark" href="#product">Try It Risk-Free</a></p>
-    </section>
+    
   </main>
 
   <footer class="footer">
