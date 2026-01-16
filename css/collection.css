@@ -13,16 +13,17 @@ body {
 
 .container {
     display: flex;
-    max-width: 1366px;
+    max-width: 1200px;
     margin: 0 auto;
-    padding: 10px 0px;
-    gap: 50px;
+    padding: 60px 20px;
+    gap: 40px;
+    align-items: center;
 }
 
 .content {
     flex: 1;
-    max-width: 500px;
-    margin-top: 40px;
+    padding: 0 20px;
+    min-width: 0; /* Prevents flex item from overflowing */
 }
 
 h1 {
@@ -86,15 +87,17 @@ h1 {
     display: flex;
     align-items: center;
     justify-content: center;
-   
+    padding: 20px;
 }
 
 .image-section img {
-    max-width: 800px;
+    width: 100%;
+    max-width: 500px;
     height: auto;
     max-height: 500px;
     object-fit: cover;
-     border-radius: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
 }
 
 /* Counters Section */
@@ -152,20 +155,23 @@ h1 {
 @media (max-width: 768px) {
     .container {
         flex-direction: column;
-        padding: 30px 20px;
+        padding: 40px 20px;
+        gap: 30px;
     }
     
-    .content {
+    .content, .image-section {
+        width: 100%;
         max-width: 100%;
-        margin-bottom: 30px;
+        padding: 0;
     }
     
     h1 {
         font-size: 2rem;
         margin-bottom: 30px;
+        text-align: center;
     }
     
-    .image-section {
-        margin-top: 20px;
+    .image-section img {
+        max-width: 100%;
     }
 }
