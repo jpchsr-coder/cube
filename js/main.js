@@ -78,11 +78,104 @@ function updateCartLink(){
   addToCart.href = `https://example.com/cart?option=${encodeURIComponent(key)}`;
 }
 
-if (form && addToCart){
-  form.addEventListener('change',()=>{updatePanels();updateCartLink();});
-  updatePanels();
-  updateCartLink();
+// Handle subscription toggling
+// Handle subscription toggling
+function setupSubscriptionTabs() {
+  const subscriptionOptions = document.querySelectorAll('.subscription-option');
+  
+  // Function to close all subscription options
+  function closeAllOptions() {
+    subscriptionOptions.forEach(option => {
+      option.classList.remove('active');
+    });
+  }
+
+  // Add click event to each subscription option
+  subscriptionOptions.forEach(option => {
+    const header = option.querySelector('.option-header');
+    const radio = option.querySelector('input[type="radio"]');
+    
+    if (header && radio) {
+      header.addEventListener('click', (e) => {
+        // Don't toggle if clicking on the radio or label
+        if (e.target.tagName === 'INPUT' || e.target.tagName === 'LABEL') {
+          return;
+        }
+        
+        // If this option is already active, do nothing
+        if (option.classList.contains('active')) {
+          return;
+        }
+        
+        // Close all options first
+        closeAllOptions();
+        
+        // Open this option
+        option.classList.add('active');
+        radio.checked = true;
+        
+        // Update cart
+        updateCartLink();
+      });
+      
+      // Also handle radio button changes
+      radio.addEventListener('change', function() {
+        if (this.checked) {
+          closeAllOptions();
+          option.classList.add('active');
+        }
+      });
+    }
+  });
+  
+  // Initialize with first option active if none is active
+  const activeOption = document.querySelector('.subscription-option.active');
+  if (!activeOption && subscriptionOptions.length > 0) {
+    subscriptionOptions[0].classList.add('active');
+    const firstRadio = subscriptionOptions[0].querySelector('input[type="radio"]');
+    if (firstRadio) firstRadio.checked = true;
+  }
 }
+
+// Initialize the subscription tabs
+document.addEventListener('DOMContentLoaded', function() {
+  setupSubscriptionTabs();
+  
+  // Initialize other functionality
+  if (form && addToCart) {
+    form.addEventListener('change', () => {
+      updatePanels();
+      updateCartLink();
+    });
+    updatePanels();
+    updateCartLink();
+  }
+});
+
+// Initialize the subscription toggling
+document.addEventListener('DOMContentLoaded', function() {
+  setupSubscriptionToggling();
+  
+  if (form && addToCart) {
+    form.addEventListener('change', () => {
+      updatePanels();
+      updateCartLink();
+    });
+    updatePanels();
+    updateCartLink();
+  }
+  
+  // Initialize with the first option active if none is active
+  const activeOption = document.querySelector('.subscription-option.active');
+  if (!activeOption) {
+    const firstOption = document.querySelector('.subscription-option');
+    if (firstOption) {
+      firstOption.classList.add('active');
+      const firstRadio = firstOption.querySelector('input[type="radio"]');
+      if (firstRadio) firstRadio.checked = true;
+    }
+  }
+});
 
 // Collection Accordion
 const accordionHeaders = document.querySelectorAll('.accordion-header');
