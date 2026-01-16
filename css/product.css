@@ -530,7 +530,141 @@
   flex-shrink: 0;
 }
 
-/* Responsive Styles */
+/* Footer Styles */
+.footer {
+  background-color: #0f4d2f;
+  color: white;
+  padding: 60px 0 40px;
+  font-size: 14px;
+}
+
+.footer-inner {
+  display: grid;
+  grid-template-columns: 2fr 1fr 2fr;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.footer-brand .logo {
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 30px;
+  color: white;
+}
+
+.social-links {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.social-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+.social-link:hover {
+  opacity: 0.8;
+}
+
+.social-link i {
+  font-size: 18px;
+  width: 24px;
+  text-align: center;
+}
+
+.footer-links {
+  display: flex;
+  gap: 60px;
+  padding-left: 40px;
+}
+
+.links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.links a {
+  color: rgba(255, 255, 255, 0.8);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.links a:hover {
+  color: white;
+}
+
+.newsletter {
+  max-width: 400px;
+  margin-left: auto;
+}
+
+.newsletter label {
+  display: block;
+  margin-bottom: 20px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.input-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.newsletter input[type="email"] {
+  flex: 1;
+  padding: 12px 15px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  font-size: 14px;
+}
+
+.newsletter input[type="email"]::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.newsletter .btn-accent {
+  background: white;
+  color: #0f4d2f;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.newsletter .btn-accent:hover {
+  background: #e6e6e6;
+}
+
+.privacy-notice {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.5;
+  margin: 0;
+}
+
+.privacy-notice a {
+  color: white;
+  text-decoration: underline;
+}
+
+/* Responsive Design */
 @media (max-width: 992px) {
   .product-grid {
     grid-template-columns: 1fr;
