@@ -542,7 +542,7 @@
   display: grid;
   grid-template-columns: 2fr 1fr 2fr;
   gap: 40px;
-  max-width: 1200px;
+  max-width: 1366px;
   margin: 0 auto;
   padding: 0 20px;
 }
@@ -638,7 +638,7 @@
 }
 
 .newsletter .btn-accent {
-  background: white;
+  background: #e99b54;
   color: #0f4d2f;
   padding: 12px 25px;
   border: none;

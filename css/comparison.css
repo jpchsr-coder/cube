@@ -137,13 +137,13 @@ td:first-child {
 }
 
 .cta-button {
-    background-color: #28a745;
+    background-color: #0f4d2f;
     color: white;
     border: none;
     padding: 0.8rem 2rem;
     font-size: 1rem;
-    font-weight: 600;
-    border-radius: 5px;
+    
+    border-radius: 20px;
     cursor: pointer;
     margin-top: 1rem;
     transition: background-color 0.3s;
